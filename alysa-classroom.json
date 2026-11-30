@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-27T16:37:30+08:00",
- "source_checked_at": "2026-11-27T16:06:00+08:00",
+ "updated_at": "2026-11-30T16:18:18+08:00",
+ "source_checked_at": "2026-11-30T16:10:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
   {
@@ -32,6 +32,15 @@
   },
   {
    "course": "6C中文 2026-2027",
+   "title": "W16篇篇流螢",
+   "due_iso": "2026-12-06",
+   "due_display": "Due 6 Dec",
+   "status": "assigned",
+   "status_zh": "未交",
+   "status_en": "Assigned"
+  },
+  {
+   "course": "6C中文 2026-2027",
    "title": "訂正閱讀挑戰<老師的腰圍>",
    "due_iso": "2026-11-18",
    "due_display": "Due 18 Nov, 23:59",
@@ -42,58 +51,34 @@
  ],
  "announcements": [
   {
+   "course": "6C FTP and English Secondary",
+   "title": "Speaking Assessment Info",
+   "posted": "2026-11-30",
+   "body": "Classroom 正文無文字，只附 Google Slides「[Y6] T1 Summative Assessment - SPEAKING (Info Slide)」，slide 全文：Term 1 Summative Speaking Assessment. Your Term 1 Summative Speaking Assessment will be held on December 7 (Monday) and 8 (Tuesday). Choose one of the three prompts from \"Coraline\" below to read out loud. You will have 1-2 minutes to read it out loud. You will be marked using the SLAF 3. You are allowed cue cards if you wish. Please bring an A4 print out of your prompt as well as a copy of \"Coraline\". 三段 prompt 原文唔喺 slide 入面。"
+  },
+  {
    "course": "6C中文 2026-2027",
-   "title": "【誠邀參與】自然寫作作家工作坊（一）：可洛教你觀察和想像自然的方法",
+   "title": "自然寫作作家工作坊（一）：可洛教你觀察和想像自然的方法",
    "posted": "2026-11-27",
-   "body": "【16:35 瀏覽器再核實原文，已更正 16:06 記錄】「全港自然寫作學習計劃暨徵文比賽2026-28」由語常會及語文基金支持及撥款，教大中國文學文化研究中心主辦。工作坊（一）：可洛教你觀察和想像自然的方法。日期：2027年1月9日（星期六），時間：上午10:30–中午12:30，地點：寧波公學（九龍觀塘功樂道7號），講者：可洛（梁偉洛，香港作家），名額：現場30人（設有Zoom直播），對象：中學生／中學老師／公眾人士，語言：粵語，線上報名：https://eduhk.au1.qualtrics.com/jfe/form/SV_1TTReamVJd6ygsK，截止報名：2026年12月30日（成功報名者將獲電郵通知）。比賽詳情：https://ckctic.eduhk.hk/zht/research-project/hong-kong-nature-writing-learning-programme-and-writing-competition-2026-28。注意：16:06 記錄寫內文日期為 2025-12-07、截止 2025-11-30、Google Form 連結，同而家帖文原文不符；瀏覽器兩次覆核（頁面文字＋截圖）均為上述 2027 年版本，帖文無「(Edited)」標記。原因未明，留待留意。"
+   "body": "「全港自然寫作學習計劃暨徵文比賽2026-28」由語文教育及研究常務委員會（語常會）及語文基金支持及撥款，香港教育大學中國文學文化研究中心主辦，文學及文化學系、中國語言學系、語文教育中心、縱橫資訊科技文化創新中心協辦，旨在透過當地自然生態觀察及自然寫作教學，推動本港學界自然寫作的風氣，推廣中華文化的「愛物惜生」觀念，同時提升學生的寫作能力。比賽請查看﹕https://ckctic.eduhk.hk/zht/research-project/hong-kong-nature-writing-learning-programme-and-writing-competition-2026-28。自然寫作作家工作坊（一）：可洛教你觀察和想像自然的方法。日期：2027年1月9日（星期六），時間：上午10:30 -中午12:30，地點：寧波公學（九龍觀塘功樂道7號），講者：可洛（梁偉洛，香港作家），名額：現場30人（設有Zoom直播），對象：中學生／中學老師／公眾人士，語言：粵語，線上報名連結：https://eduhk.au1.qualtrics.com/jfe/form/SV_1TTReamVJd6ygsK，截止報名日期：2026年12月30日（成功報名者將獲電郵通知）。"
   },
   {
    "course": "6C FTP and English Secondary",
    "title": "Pyjama Day",
    "posted": "2026-11-25",
    "body": "Pyjama Day。附件：2627 Pyjamas Day.pdf — 「CKY PYJAMAS DAY / Friday, 4th December 2026 / WEAR YOUR COSIEST PJS ON THIS DAY!」"
-  },
-  {
-   "course": "2627_6C Mathematics Secondary",
-   "title": "",
-   "posted": "2026-11-20",
-   "body": "For Assessment review，you may use, but not limited to, the following materials: - homework book; (example answer posted on GC) - UCs; - Mock paper; (MS posted on GC) - booklets of 4 units and revision booklets. Good luck on the test，your hard work will pay off～"
-  },
-  {
-   "course": "6C中文 2026-2027",
-   "title": "",
-   "posted": "2026-11-19",
-   "body": "無正文。附件：PDF「Y6溫習卷參考答案.pdf」。"
   }
  ],
  "materials": [
   {
-   "course": "2627_6C Mathematics Secondary",
-   "title": "Y6 1st Assessment Mock paper MS",
-   "posted": "2026-11-20",
-   "body": "無文字說明。附件：1st term_PRACTICE PAPER 2_MS.pdf、Y6_1st term_PRACTICE PAPER1_MS.pdf。"
-  },
-  {
-   "course": "2627_6C Mathematics Secondary",
-   "title": "HW01-04 Example answer",
-   "posted": "2026-11-20",
-   "body": "Credit to Marissa (6A) and Ashley (6C)。附件：Example answer HW01(Unit 1).pdf、Example answer HW02(Unit 2).pdf、Example answer HW03(Unit 3).pdf、Example answer HW04(Unit 4).pdf。"
-  },
-  {
-   "course": "6C ICT (2026-2027)",
-   "title": "Lesson Slides",
-   "posted": "2026-11-19",
-   "body": "Students, The Digital Society Slides for revision. Mr. Man. 附件：Google Slides「Digital Society 1」「Welcome to ICT」「AI Prompting 1」「AI Prompting 2」「Digital Society 2」。17/11 建立、19/11 編輯。"
+   "course": "6C中文 2026-2027",
+   "title": "",
+   "posted": "2026-11-27",
+   "body": "9/11 建立、27/11 編輯，附件 PDF。老師同日班級留言（Heidi Shangguan）：「再次提醒同學們：下週口語評估，先片段朗讀，再短講。請提前做好準備喔，加油～」未講確實日期。"
   }
  ],
  "grades": [],
  "calendar": [
-  {
-   "date_display": "11月27日 星期五",
-   "date_iso": "2026-11-27",
-   "time": "",
-   "title": "Black Friday"
-  },
   {
    "date_iso": "2026-11-30",
    "date_display": "11月30日 星期一",
@@ -105,6 +90,12 @@
    "date_display": "12月3日 星期四",
    "time": "",
    "title": "📝 功課到期：6C ICT (2026-2027) Thunkable 1"
+  },
+  {
+   "date_iso": "2026-12-06",
+   "date_display": "12月6日 星期日",
+   "time": "",
+   "title": "📝 功課到期：6C中文 W16篇篇流螢"
   }
  ],
  "timetable": {
