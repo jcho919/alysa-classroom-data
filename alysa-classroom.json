@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T16:44:01+08:00",
- "source_checked_at": "2026-11-30T16:10:00+08:00",
+ "updated_at": "2026-12-01T16:17:54+08:00",
+ "source_checked_at": "2026-12-01T16:05:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
   {
@@ -8,15 +8,6 @@
    "title": "Dear Book log and Presentation",
    "due_iso": null,
    "due_display": "No due date",
-   "status": "assigned",
-   "status_zh": "未交",
-   "status_en": "Assigned"
-  },
-  {
-   "course": "2627_6C Mathematics Secondary",
-   "title": "UC04（pop quiz）Correction and Parent Signature",
-   "due_iso": "2026-11-30",
-   "due_display": "Due 30 Nov",
    "status": "assigned",
    "status_zh": "未交",
    "status_en": "Assigned"
@@ -40,6 +31,15 @@
    "status_en": "Assigned"
   },
   {
+   "course": "2627_6C Mathematics Secondary",
+   "title": "UC04（pop quiz）Correction and Parent Signature",
+   "due_iso": "2026-11-30",
+   "due_display": "Due 30 Nov, 23:59",
+   "status": "missing",
+   "status_zh": "已逾期",
+   "status_en": "Missing"
+  },
+  {
    "course": "6C中文 2026-2027",
    "title": "訂正閱讀挑戰<老師的腰圍>",
    "due_iso": "2026-11-18",
@@ -50,6 +50,18 @@
   }
  ],
  "announcements": [
+  {
+   "course": "2627_6C Mathematics Secondary",
+   "title": "",
+   "posted": "2026-12-01",
+   "body": "Dear students,\nPlease see the attachment for a list of upcoming competitions.\n-EDB Creative Infographic Design Competition (Y7-12)\n-EDB Mathematics Book Report Competition for Secondary Schools (Y7-12)\n-EDB Mathematics Project Competition for secondary schools (Y7-9)\n-2026/27 Statistical Project Competition for Secondary School Students (Y7-12)\n-2027 Hong Kong Bauhinia Mathematics Cup (Y6)\nFor further information or any questions please contact Mr. Forrest Li (forrest_li@cky.edu.hk) or Mr. Yan Cheung (yan_cheung@cky.edu.hk)。公告話有附件，但 Stream 未見附件連結，未核實。"
+  },
+  {
+   "course": "6C History 2026-2027",
+   "title": "Post Cards",
+   "posted": "2026-12-01",
+   "body": "Post Cards。附件：Microsoft PowerPoint「2.5 Spread of Greek Culture in the Hellenistic Era (2).pptx」。"
+  },
   {
    "course": "6C FTP and English Secondary",
    "title": "Speaking Assessment Info",
@@ -79,12 +91,6 @@
  ],
  "grades": [],
  "calendar": [
-  {
-   "date_iso": "2026-11-30",
-   "date_display": "11月30日 星期一",
-   "time": "",
-   "title": "📝 功課到期：2627_6C Mathematics Secondary UC04（pop quiz）Correction and Parent Signatur…"
-  },
   {
    "date_iso": "2026-12-03",
    "date_display": "12月3日 星期四",
