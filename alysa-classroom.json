@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T16:17:54+08:00",
+ "updated_at": "2026-12-01T16:33:37+08:00",
  "source_checked_at": "2026-12-01T16:05:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
@@ -675,6 +675,33 @@
   "subjects": []
  },
  "study_plans": [
+  {
+   "date": "2026-12-01",
+   "date_display": "12月1日（星期二）",
+   "plan_text": "琛琛每日溫習計劃（12月1日，星期二）\n\n逾期未交：\n- 數學 UC04（pop quiz）Correction and Parent Signature：11月30日 23:59 已到期，仲未交 — 今晚第一時間做，連家長簽名\n- 中文 訂正閱讀挑戰<老師的腰圍>：11月18日已到期，仲未交；錯字成個詞語抄3遍，影相上傳 Classroom — 今晚第一時間做\n\n今日功課：\n- ICT Thunkable 1：12月3日（星期四）23:59 到期\n- 中文 W16篇篇流螢：12月6日（星期日）23:59 到期\n- 英文 Dear Book log and Presentation：無到期日，繼續做\n\n測驗／評估預告：\n- 數學 UC05：老師今日曾經出公告話 12月7日（星期一）考，範圍 Unit 01–04，但嗰則公告之後喺 Classroom 消失咗，未能確認 — 要問返老師；無論如何，今晚開始溫 Unit 01–04 穩陣啲\n- 英文 T1 Summative Speaking：12月7日（星期一）及 8日（星期二），仲有 6 日。揀三段 Coraline prompt 其中一段，大聲讀 1–2 分鐘，用 SLAF 3 評分；可以用 cue cards；要帶 A4 prompt 打印本＋Coraline 書。三段 prompt 原文唔喺 slide 入面，唔好估\n- 中文說話評估：日期未公布；題目「我的榜樣」，1.5分鐘\n- 地理 Our Restless Earth 評估：日期未公布（公告話三星期內考）；reference sheet 評估當日交，計分\n- 音樂筆試：日期未公布；30分鐘，A卷聆聽、B卷音樂知識，可帶A4雙面 reference sheet\n- 中文世界閱讀日比賽：交件截止 12月11日\n- CKY 25週年比賽：交件截止 12月7日\n\n今日新消息：\n- 數學：EDB 數學比賽清單（5 項比賽：創意資訊圖設計、數學書籍報告、數學專題研習、統計習作、2027 香港紫荊數學盃 Y6），有興趣問 Forrest Li 或 Yan Cheung\n- 歷史：新公告「Post Cards」，附 PowerPoint「2.5 Spread of Greek Culture in the Hellenistic Era (2).pptx」\n\n練習紙（之前出過，永久連結）：\n- 英文 Speaking 練習紙（昨日新出）：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/english-speaking-practice-2026-11-30.pdf\n- 英文 T1 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/english-t1-summative-practice-2026-11-16.pdf\n- ICT Term 1 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/ict-t1-assessment-practice-2026-11-17.pdf\n- 地理 Our Restless Earth 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/geo-restless-earth-practice-2026-10-05.pdf\n- 中文背誦練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/chinese-recitation-practice-2026-11-18.pdf\n\n其他：\n- 12月3日（星期四）中文實地考察；12月4日（星期五）Pyjama Day，著睡衣返學；游泳課改到 12月11日\n\n今晚時間表（19:00–20:00食飯，20:30–22:00溫習，22:00瞓）：\n- 20:30–21:00 數學 UC04 訂正＋家長簽名（已逾期，今晚主力）\n- 21:00–21:30 中文訂正閱讀挑戰（已逾期）\n- 21:30–21:55 英文 Speaking：揀 Coraline prompt＋朗讀練習一次；數學 UC05 溫 Unit 01–04 快速睇一次\n- 21:55–22:00 執書包\n\n聽日（星期三）：\n- ICT Thunkable 1 繼續做（星期四到期）＋ 中文 W16篇篇流螢開始 ＋ 數學 UC05 溫習 ＋ Speaking 朗讀練習",
+   "links": [
+    {
+     "title": "英文 Speaking 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/english-speaking-practice-2026-11-30.pdf"
+    },
+    {
+     "title": "英文 T1 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/english-t1-summative-practice-2026-11-16.pdf"
+    },
+    {
+     "title": "ICT Term 1 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/ict-t1-assessment-practice-2026-11-17.pdf"
+    },
+    {
+     "title": "地理 Our Restless Earth 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/geo-restless-earth-practice-2026-10-05.pdf"
+    },
+    {
+     "title": "中文背誦練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/chinese-recitation-practice-2026-11-18.pdf"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "date_display": "11月30日（星期一）",
