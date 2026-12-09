@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T16:31:07+08:00",
- "source_checked_at": "2026-12-08T16:10:00+08:00",
+ "updated_at": "2026-12-09T16:18:21+08:00",
+ "source_checked_at": "2026-12-09T16:05:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
   {
@@ -15,6 +15,24 @@
   {
    "course": "Y6-B Japanese 日本語 にほんご 2026-27 (Nov-Mar)",
    "title": "Can-do",
+   "due_iso": null,
+   "due_display": "No due date",
+   "status": "assigned",
+   "status_zh": "未交",
+   "status_en": "Assigned"
+  },
+  {
+   "course": "6C FTP and English Secondary",
+   "title": "Project",
+   "due_iso": null,
+   "due_display": "No due date",
+   "status": "assigned",
+   "status_zh": "未交",
+   "status_en": "Assigned"
+  },
+  {
+   "course": "Y6CD Food and Nutrition #2",
+   "title": "Smoothie Evaluation",
    "due_iso": null,
    "due_display": "No due date",
    "status": "assigned",
@@ -58,6 +76,15 @@
    "status_en": "Assigned"
   },
   {
+   "course": "6C中文 2026-2027",
+   "title": "Y6第一學期期末評估閱讀卷",
+   "due_iso": "2026-12-13",
+   "due_display": "Due 13 Dec, 23:59",
+   "status": "assigned",
+   "status_zh": "未交",
+   "status_en": "Assigned"
+  },
+  {
    "course": "6C Drama",
    "title": "Improvisation Homework",
    "due_iso": "2026-12-17",
@@ -87,16 +114,28 @@
  ],
  "announcements": [
   {
-   "course": "2627 6C Geography",
-   "title": "Reminder: Homework #4(Homework booklet) p10.p.11 is due Monday 14th December.",
-   "posted": "2026-12-08",
-   "body": "Reminder: Homework #4(Homework booklet) p10.p.11 is due Monday 14th December."
+   "course": "2627_6C Mathematics Secondary",
+   "title": "",
+   "posted": "2026-12-09",
+   "body": "Established in 1950, the American Mathematics Competitions (AMC), organised by the Mathematical Association of America (MAA), is one of the most prestigious and widely recognised mathematics competitions for secondary students, with participants from over 40 countries and regions worldwide. · Registration Deadline: Tuesday January 5th, 2027 · Date and Time: Monday January 25th, 2027. 16:15 – 17:00 in Room 501 (Tentative) · Format: Online format, 40 minutes examination with 25 multiple choice questions. (Must bring own fully charged laptop) · Fee: HKD 100 (Cash) · Grade and Age: In Grade 8 or below & under 15.5 years of age on the day of the competition This is a fantastic opportunity to engage with mathematics beyond the classroom. If you're interested, fill in the below information and return it to Mr. Forrest Li (forrest_li@cky.edu.hk) or Mr. Yan Cheung (yan_cheung@cky.edu.hk) with HKD $100. For more information, visit the MAA website: www.maa.org/amc. For past papers and solutions, visit www.artofproblemsolving.com. For future reference the AMC 10/12 competitions are strongly recommended for students considering mathematics, engineering, computer science at university and can be a valuable academic achievement to include in university applications and CVs. 注意：帖文話「fill in the below information」但 Stream 未見表格／附件。"
   },
   {
    "course": "6C FTP and English Secondary",
-   "title": "",
+   "title": "Secret Santa 6C",
+   "posted": "2026-12-09",
+   "body": "附連結 Google Sheet「Secret Santa 6C」。"
+  },
+  {
+   "course": "2627 6C Geography",
+   "title": "Reminder: Homework #4(Homework booklet) p10.p.11 is due Monday 14th December.",
+   "posted": "2026-12-08",
+   "body": "Dear all, Reminder: Homework #4(Homework booklet) p10.p.11 is due Monday 14th December. Please complete the questions in the booklet. Many thanks, Ms. Cormack"
+  },
+  {
+   "course": "6C FTP and English Secondary",
+   "title": "Robotics Christmas workshop",
    "posted": "2026-12-07",
-   "body": "Hello everyone! The CKY Robotics Team is hosting a Christmas workshop for Year 6-8 students! This workshop is aimed at CKY junior secondary students with an interest in Engineering/Robotics related activities. You will have the opportunity to build a robotic creature using a Buzzbot kit. About Buzzbot Buzzbot is a highly accessible robot kit that lowers the barrier for STEM to be experienced and enjoyed by kids. Through a variety of engaging lessons and challenges, Buzzbot is the perfect choice for students who are looking for an accessible, rewarding and challenging introduction into robotics. Important information Date and time: 15/12 (Tue) 4:15-5:45 pm Venue: 611 Teachers In-charge: Mr Stanley Kong Please submit this form by 10/12 to express your interest in this workshop. 附件：Google Form「Robotics In-School Workshop Applications」。"
+   "body": "Dear students, We are delighted to invite you to join the Robotics Christmas workshop on Tuesday 15th December from 4:15 - 5:45pm in room 611. This is a wonderful opportunity for students to explore creativity, teamwork, and innovation through hands-on robotic activities. Please complete the following form by Wednesday, 10th December to indicate your interest: https://forms.office.com/r/WcXQ8K6R6p We look forward to seeing many of you there! Mr. Ghomrassi（表格 10/12 截止；工作坊 15/12 16:15–17:45，611室。）"
   },
   {
    "course": "Y6-B Japanese 日本語 にほんご 2026-27 (Nov-Mar)",
@@ -106,37 +145,37 @@
   },
   {
    "course": "6C FTP and English Secondary",
-   "title": "",
+   "title": "Work Exhibition",
    "posted": "2026-12-04",
-   "body": "Hello Y6 to Y8 students, In mid-January 2027, we will be setting up a work exhibition to display your work to all the parents and students. CKY School would like to give every child the opportunity to showcase their best piece of work. Please indicate two subjects that you preferred to submit work for exhibition the most below by 11th Dec 2026. If no preference is provided by the deadline, you will be assigned to showcase in a specific subject. The result will be announced to you by 17th Dec 2026. Your subject teachers will be aware of this and will collect one piece of work from you in early January 2027. Note that other subject teachers may still ask you to provide work for displaying if needed. Here's your shot to let your work glow, don't pass up showing parents and schoolmates what you've aced! If you have any questions or concerns, please feel free to reach out to your subject teacher or Ms Sabrina Tang (sabrina_tang@cky.edu.hk). 附件：Google Form「Work Exhibition - Student's Subject Preference」http://forms.gle/7BoekqSwAxxEcg2A8。"
+   "body": "Dear Parents and Students, We are delighted to invite you to participate in this year's Work Exhibition. This event celebrates our students' hard work and achievements, and it is also a wonderful chance for our families to see the results of the learning in the classroom. Please take a moment to fill in the Google Form below indicating which subjects you would like your child's work to be displayed in. Kindly complete the form by 11th December 2026. The exhibition will be held on 6th January 2027, with results announced by 17th December 2026. We are delighted to have the opportunity to celebrate your children's learning achievements. Thank you for your support. The link to the form is: https://forms.office.com/r/8r5j4b3FqK Warm regards, Mr. Ghomrassi and Ms. Chung（科目意向表 11/12 截止；展覽 2027-01-06；結果 17/12 公布。）"
   },
   {
    "course": "6C中文 2026-2027",
    "title": "",
    "posted": "2026-12-04",
-   "body": "。附件：4 個音頻／影片（今日 Stream 未顯示檔名；7/12 記錄：6F曾心悅、6C譚晴、6C劉雪晴、6F古琋悠）。"
+   "body": "標題以外無其他正文。附件（4 個）：Audio 6F曾心悅_大林寺桃花.m4a、Video 6C譚晴_秋夕.mov、Audio 6C劉雪晴_春雪.m4a、Audio 6F古琋悠_秋夕.m4a。"
   },
   {
    "course": "6C/6D STEM",
-   "title": "",
+   "title": "STEM Arcade Game",
    "posted": "2026-12-03",
-   "body": "Kind reminder, Arcade Game Project: Tuesday 8th December during P0/FTP period - projects will be graded for students who could not test during class. Please ensure you and your partner have all material ready for testing Tuesday 8th December, to receive your final grade for the project. Thank you and congratulations on your TWO STEM projects this term. Well done 🥳🎉 Mr. Man.（2026-12-04 已編輯；老師 4/12 班級留言：拍檔因比賽／活動缺席可延期。補測日期 12月8日星期二 P0／FTP 不變。）"
+   "body": "Dear all, We are excited to announce the launch of the STEM Arcade Game project! All Year 6 students will create their own arcade games using Scratch. Below is the STEM project timeline: (1) Week 1 (Dec 8-12): Project preparation and learning (2) Week 2 (Dec 15-19): Design and development (3) Week 3 (Jan 5-9): Final testing and showcase preparation (4) Week 4 (Jan 12-16): Arcade game showcase and peer assessment All details and materials will be available on the STEM Google Classroom. The project will be graded as a summative assessment, so please take it seriously and prepare well. Let's make this a great project together! For those who have not submitted the first STEM assignment yet, please catch up on Tuesday (Dec 8) during P0/FTP. Mr. Chung（2026-12-04 已編輯；補測日期 12月8日星期二 P0／FTP 已過。）"
   },
   {
    "course": "6C Drama",
    "title": "Write your groups:",
    "posted": "2026-12-03",
-   "body": "Write your groups:（班級留言共 6 則，最新 7/12 Isla To：Group 6: Waverley, Chloe, Isla, Aria；之前 5/12：Group 5: Josh, Ali）"
+   "body": "Dear all, Please write your groups and members in the comments.（班級留言共 6 則：7/12 Tania So：Group 4: Anika, Alysa, Hayley, Tania；7/12 Renee Tam：Group 2: Renee, Ainsley, Ellie, Tanya；7/12 Isla To：Group 6: Waverley, Chloe, Isla, Aria；6/12 Charmaine Ng：Group 5: Nahla, Ainsley, Charlotte?（顯示截斷）；3/12 Sophie Yung：Group 3: Isla H, Sophie, Anise, Nicole；3/12 Renee Tam：Group 1: Anise, Nicole, Isla H, Tanya）"
   },
   {
    "course": "6C中文 2026-2027",
    "title": "",
    "posted": "2026-12-03",
-   "body": "下週一，請課代表收齊10月2日佈置的功課《閱讀護照》，會算期末成績。等級評定如下：M：認真完成「閱讀記錄表」4篇+「閱讀報告」1篇 S：認真完成「閱讀記錄表」5篇+「閱讀報告」1篇 Ex：認真完成「閱讀記錄表」6篇+「閱讀報告」2篇 如果弄丟了，請自己打印。已附上《閱讀護照》附件。加油～ 附件：PDF「2026-2027閱讀護照(Y6) _完稿.pdf」。注意：等級標準今日版本同 4/12 記錄一致，同 7/12 記錄唔同（7/12：S：4篇；Ex：4篇＋1篇報告＋封面設計），未確認係編輯定另一則帖。"
+   "body": "各位同學： 1. 完成4篇課外閱讀和1篇閱讀報告，可以達到M級； 2. 完成5篇課外閱讀和1篇閱讀報告，可以達到S級； 3. 完成6篇課外閱讀和2篇閱讀報告，可以達到Ex級。 請大家努力閱讀，積極參加！ 有疑問可以諮詢中文老師。 謝謝！ 附件：PDF「2026-2027閱讀護照(Y6) _完稿.pdf」。等級標準今日版本同 8/12 記錄一致，已確認。"
   },
   {
    "course": "6CD Girls PE",
-   "title": "",
+   "title": "Swimming Lessons in Term 1",
    "posted": "2026-12-03",
    "body": "Dear all, Due to the Chinese Field Trip on 3/12/2026, the 4th swimming lesson has been rescheduled to 11/12/2026. Please remember to bring your swimming kit. Regards, Ms Yau（原帖 11月16日建立，3/12 編輯）"
   },
@@ -144,37 +183,7 @@
    "course": "6C History 2026-2027",
    "title": "Follow the instructions and finish the project.",
    "posted": "2026-12-02",
-   "body": "Follow the instructions and finish the project. 附件：Microsoft Word「Greetings from Alexandria project.docx」。"
-  },
-  {
-   "course": "2627_6C Mathematics Secondary",
-   "title": "",
-   "posted": "2026-12-01",
-   "body": "Dear students, Please see the attachment for a list of upcoming competitions. - EDB Creative Infographic Design Competition (Y7-12) - EDB Statistics Creative Writing Competition (Y7-12) - International Mathematical Olympiad Hong Kong Selection Contest (Y7-12) - Hong Kong Mathematics Olympiad (Y7-12) - 2026-27 HK & Macau Mathematical Olympiad Open Contest (Y7-12) If you are interested in any of these competitions, please contact Mr Forrest Li, or the math competition team (Ms Yan Cheung). 注意：正文今日版本列出 5 項比賽，同 7/12 記錄唔同（之前只講 4/12 前填 Google Form），未確認係編輯定另一則帖；Stream 未見附件連結。"
-  },
-  {
-   "course": "6C History 2026-2027",
-   "title": "Post Cards",
-   "posted": "2026-12-01",
-   "body": "Post Cards。附件：Microsoft PowerPoint「2.5 Spread of Greek Culture and Hellenistic Age ppt.pptx」。"
-  },
-  {
-   "course": "6C FTP and English Secondary",
-   "title": "Speaking Assessment Info",
-   "posted": "2026-11-30",
-   "body": "Classroom 正文無文字，附連結 Google Slides「[Y6] T1 Summative Assessment - SPEAKING (Info Slide)」，slide 全文：Term 1 Summative Speaking Assessment. Your Term 1 Summative Speaking Assessment will be held on December 7 (Monday) and 8 (Tuesday). Choose one of the three prompts from \"Coraline\" below to read out loud. You are marked using the SLAF 3. You are allowed cue cards if you wish. Please bring an A4 print out of your prompt as well as a copy of \"Coraline\". 三段 prompt 原文唔喺 slide 入面（Prompt 1 pp. 25-26；Prompt 2 pp. 75-76；Prompt 3 pp. 82-83）。注意：slide 於 12月7日朝早由 Karen Wong 編輯過，內容睇落同 30/11 版一樣，改咗咩未能確定。"
-  },
-  {
-   "course": "Y6-B Japanese",
-   "title": "Question for Japanese",
-   "posted": "2026-11-30",
-   "body": "Classroom 正文無文字，附連結 https://forms.gle/km9nqTPiMTGpbSoW8（Question for Japanese）。"
-  },
-  {
-   "course": "Y6-B Japanese",
-   "title": "Japanese Culture",
-   "posted": "2026-11-30",
-   "body": "Classroom 正文無文字，附連結 Book Creator「JAPANESE CULTURE」https://read.bookcreator.com/v38PWOACeDNn6TNT4ygs10UrltG2/ixrEKcWFTfyzD_tKhhvN9g。"
+   "body": "Follow the instructions and finish the project. 附件：Microsoft Word「Greetings from Alexandria project.docx」。狀態：Handed in。"
   }
  ],
  "materials": [
@@ -183,12 +192,6 @@
    "title": "Y6 Lesson 9 & 10: Erosion and Deposition",
    "posted": "2026-12-08",
    "body": "Y6 Lesson 9 & 10: Erosion and Deposition（教材，非功課／公告）。"
-  },
-  {
-   "course": "Y6-B Japanese",
-   "title": "Japanese Classwork materials",
-   "posted": "2026-11-30",
-   "body": "Classwork 內材料（Stream 無顯示）：Classroom Japanese、Number、数字の歌、PDF（附音頻）、あいうえお and あかさたな、Hiragana and Katakana、Numbers 1-10、Katakana、Hiragana、Vocabulary、A Japanese song。"
   }
  ],
  "grades": [],
@@ -216,6 +219,12 @@
    "date_display": "12月13日 星期日",
    "time": "",
    "title": "📝 功課到期：6C中文 W17篇篇流螢"
+  },
+  {
+   "date_iso": "2026-12-13",
+   "date_display": "12月13日 星期日",
+   "time": "",
+   "title": "📝 功課到期：6C中文 Y6第一學期期末評估閱讀卷"
   },
   {
    "date_iso": "2026-12-17",
