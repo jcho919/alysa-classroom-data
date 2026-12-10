@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-09T16:33:53+08:00",
- "source_checked_at": "2026-12-09T16:05:00+08:00",
+ "updated_at": "2026-12-10T16:22:13+08:00",
+ "source_checked_at": "2026-12-10T16:20:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
   {
    "course": "6C FTP and English Secondary",
-   "title": "Dear Book log and Presentation",
+   "title": "Dear Book, log your progress…",
    "due_iso": null,
    "due_display": "No due date",
    "status": "assigned",
@@ -13,8 +13,8 @@
    "status_en": "Assigned"
   },
   {
-   "course": "Y6-B Japanese 日本語 にほんご 2026-27 (Nov-Mar)",
-   "title": "Can-do",
+   "course": "6C FTP and English Secondary",
+   "title": "\"Can-do\" Task 5",
    "due_iso": null,
    "due_display": "No due date",
    "status": "assigned",
@@ -24,15 +24,6 @@
   {
    "course": "6C FTP and English Secondary",
    "title": "Project",
-   "due_iso": null,
-   "due_display": "No due date",
-   "status": "assigned",
-   "status_zh": "未交",
-   "status_en": "Assigned"
-  },
-  {
-   "course": "Y6CD Food and Nutrition #2",
-   "title": "Smoothie Evaluation",
    "due_iso": null,
    "due_display": "No due date",
    "status": "assigned",
@@ -94,6 +85,15 @@
    "status_en": "Assigned"
   },
   {
+   "course": "6C ICT (2026-2027)",
+   "title": "Thunkable 2",
+   "due_iso": "2027-01-06",
+   "due_display": "Due 6 Jan 2027",
+   "status": "assigned",
+   "status_zh": "未交",
+   "status_en": "Assigned"
+  },
+  {
    "course": "6C中文 2026-2027",
    "title": "W16篇篇流螢",
    "due_iso": "2026-12-06",
@@ -114,16 +114,28 @@
  ],
  "announcements": [
   {
+   "course": "6CD Girls PE",
+   "title": "",
+   "posted": "2026-12-10",
+   "body": "Dear all, Tomorrow (11/12) will be the 4th Swimming lesson, please bring your Swimming Kit. Regards, Ms Yau"
+  },
+  {
+   "course": "6C/6D STEM",
+   "title": "Welcome Rotation 2 Year 6 students to STEM 6C/6D !",
+   "posted": "2026-12-09",
+   "body": "Say hi in the comments below! Mr. Man. 班級留言共 37 則，全部 9/12，全部簡短打招呼（例如 Hi Mr Man!、Hi!、Hello everyone! I'm excited to be here!）；Alysa Cho 未留言。"
+  },
+  {
    "course": "2627_6C Mathematics Secondary",
    "title": "",
    "posted": "2026-12-09",
-   "body": "Established in 1950, the American Mathematics Competitions (AMC), organised by the Mathematical Association of America (MAA), is one of the most prestigious and widely recognised mathematics competitions for secondary students, with participants from over 40 countries and regions worldwide. · Registration Deadline: Tuesday January 5th, 2027 · Date and Time: Monday January 25th, 2027. 16:15 – 17:00 in Room 501 (Tentative) · Format: Online format, 40 minutes examination with 25 multiple choice questions. (Must bring own fully charged laptop) · Fee: HKD 100 (Cash) · Grade and Age: In Grade 8 or below & under 15.5 years of age on the day of the competition This is a fantastic opportunity to engage with mathematics beyond the classroom. If you're interested, fill in the below information and return it to Mr. Forrest Li (forrest_li@cky.edu.hk) or Mr. Yan Cheung (yan_cheung@cky.edu.hk) with HKD $100. For more information, visit the MAA website: www.maa.org/amc. For past papers and solutions, visit www.artofproblemsolving.com. For future reference the AMC 10/12 competitions are strongly recommended for students considering mathematics, engineering, computer science at university and can be a valuable academic achievement to include in university applications and CVs. 注意：帖文話「fill in the below information」但 Stream 未見表格／附件。"
+   "body": "Established in 1950, the American Mathematics Competitions (AMC) is the leading mathematics competition in the US. It challenges students to think critically, use logic and problem-solving skills and tackle complex mathematical problems in a short period of time. This is a voluntary competition for any Y5 and Y6 student who would like to try to challenge themselves and practice their problem solving skills. We are delighted to be able to offer you the opportunity to participate in this competition. There are two levels of competition: AMC 8 for students in Year 8 and below; AMC 10/12 for students in Year 10 and below. As our students are aged under 14.5, they are eligible to participate in the AMC 8 competition, and if they achieve high scores, they might receive a prize. The AMC 8 competition will take place on Friday 23 January 2026 at 2:00-2:40pm. It is a 40-minute exam consisting of 25 multiple-choice questions. Interested students will need to pay HKD100 to join the competition. Please note that your participation is at your own expense. Please fill in the below information and return it to Mr Forrest Li or Mr Yan Cheung, together with HKD100, before the end of Friday 12 December 2025 [sic]. Please note that after the deadline, no registration can be arranged. Please ask your teacher if you have any questions. The AMC 8 competition is an individual event and requires your full concentration and attention. Please note that we will be selecting a small group of students for AMC 10/12. The recommended students should have achieved high scores in the AMC 8 competition and have a strong interest in mathematics. 注意：帖文話「fill in the below information」但 Stream 未見表格／附件／報名資料；正文日期（2026-01-23、2025-12-12）同 9/12 記錄（2027-01-05 截止、2027-01-25 考試）唔同，未確認。"
   },
   {
    "course": "6C FTP and English Secondary",
    "title": "Secret Santa 6C",
    "posted": "2026-12-09",
-   "body": "附連結 Google Sheet「Secret Santa 6C」。"
+   "body": "正文只有連結 https://docs.google.com/spreadsheets/d/1c3a5N3KcNqO7O8bXv3e3wE_8z7yKzX8Qv4e2eQp9s7z/edit?usp=sharing。附件：Google Sheets「Secret Santa 6C」。"
   },
   {
    "course": "2627 6C Geography",
@@ -135,7 +147,7 @@
    "course": "6C FTP and English Secondary",
    "title": "Robotics Christmas workshop",
    "posted": "2026-12-07",
-   "body": "Dear students, We are delighted to invite you to join the Robotics Christmas workshop on Tuesday 15th December from 4:15 - 5:45pm in room 611. This is a wonderful opportunity for students to explore creativity, teamwork, and innovation through hands-on robotic activities. Please complete the following form by Wednesday, 10th December to indicate your interest: https://forms.office.com/r/WcXQ8K6R6p We look forward to seeing many of you there! Mr. Ghomrassi（表格 10/12 截止；工作坊 15/12 16:15–17:45，611室。）"
+   "body": "Dear 6C, We are hosting a Robotics Christmas workshop on 18th December. Please indicate your interest by filling in this form by 10/12 (link: https://forms.gle/6Z9U7F2mJw2JdYp7) We look forward to seeing you there!（表格 10/12 截止；工作坊 18/12。注意：今日版本日期／連結同之前記錄（15/12 16:15–17:45，611室；forms.office.com/r/WcXQ8K6R6p）唔同，未確認。）"
   },
   {
    "course": "Y6-B Japanese 日本語 にほんご 2026-27 (Nov-Mar)",
@@ -178,12 +190,6 @@
    "title": "Swimming Lessons in Term 1",
    "posted": "2026-12-03",
    "body": "Dear all, Due to the Chinese Field Trip on 3/12/2026, the 4th swimming lesson has been rescheduled to 11/12/2026. Please remember to bring your swimming kit. Regards, Ms Yau（原帖 11月16日建立，3/12 編輯）"
-  },
-  {
-   "course": "6C History 2026-2027",
-   "title": "Follow the instructions and finish the project.",
-   "posted": "2026-12-02",
-   "body": "Follow the instructions and finish the project. 附件：Microsoft Word「Greetings from Alexandria project.docx」。狀態：Handed in。"
   }
  ],
  "materials": [
@@ -231,6 +237,12 @@
    "date_display": "12月17日 星期四",
    "time": "",
    "title": "📝 功課到期：6C Drama Improvisation Homework"
+  },
+  {
+   "date_iso": "2027-01-06",
+   "date_display": "1月6日 星期三",
+   "time": "",
+   "title": "📝 功課到期：6C ICT (2026-2027) Thunkable 2"
   }
  ],
  "timetable": {
