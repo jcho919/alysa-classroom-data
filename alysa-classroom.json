@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T16:22:13+08:00",
+ "updated_at": "2026-12-10T17:04:58+08:00",
  "source_checked_at": "2026-12-10T16:20:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
@@ -816,6 +816,29 @@
   "subjects": []
  },
  "study_plans": [
+  {
+   "date": "2026-12-10",
+   "date_display": "12月10日（星期四）",
+   "plan_text": "琛琛每日溫習計劃（12月10日，星期四）\n\n逾期未交：\n- 中文 W16篇篇流螢：12月6日 23:59 已到期，仲未交 — 今晚第一時間做\n- 數學 UC04（pop quiz）Correction and Parent Signature：11月30日 23:59 已到期，仲未交 — 今晚做埋，連家長簽名\n\n明日到期（12月11日，星期五 23:59）：\n- 歷史 Reflection Summative：寫兩樣今學期做得好嘅嘢＋兩樣下學期要改善嘅嘢\n- 數學 Term1 Assessment Paper 1 Correction and Signature\n- 數學 Term1 Assessment Paper 2 Correction and Signature\n- 作品展覽科目意向表：聽日前填好\n- 聽日第 4 堂游泳課，記得帶泳具\n\n12月13日（星期日）23:59 到期：\n- 中文 W17篇篇流螢\n- 中文 Y6第一學期期末評估閱讀卷：1小時限時做卷，對答案記分，紅筆訂正＋家長簽名，13/12前上傳已訂正及簽署試卷照片（右上角寫姓名及分數）\n\n12月14日（星期一）到期：\n- 地理 Homework #4（homework booklet p.10–11）\n\n12月17日（星期四）到期：\n- Drama Improvisation Homework — 琛琛 Group 4：Anika、Alysa、Hayley、Tania\n\n今日新增：\n- ICT Thunkable 2：2027年1月6日到期 — 將遊戲做複雜啲，至少加 4 項新功能（計時、計分、更多關卡、更高難度、更多生命、更多音效、更多障礙、更多角色）；Thunkable 帳戶只可存 3 個項目，唔需要嘅要刪走\n- Smoothie Evaluation 已交，唔再喺功課清單\n\n未定到期日：\n- 英文 Project、Dear Book log、日文 Can-do Task 5\n\n測驗／評估預告：\n- 數學 UC05：Classroom 搵唔到測驗日期（之前嗰則帖已消失），未能確認 — 要問返老師；今晚先溫 Unit 01–04 穩陣啲\n- AMC 8：Classroom 兩個版本日期對唔上（一個寫報名截止 2027-01-05、考試 2027-01-25；另一個仲係舊嘅 2025 年日期），要問 Mr Forrest Li／Mr Yan Cheung 確認\n- 中文說話評估、地理 Our Restless Earth 評估、音樂筆試：日期未公布\n\n練習紙（之前出過，永久連結）：\n- 英文 T1 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/english-t1-summative-practice-2026-11-16.pdf\n- ICT Term 1 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/ict-t1-assessment-practice-2026-11-17.pdf\n- 地理 Our Restless Earth 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/geo-restless-earth-practice-2026-10-05.pdf\n- 中文背誦練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/chinese-recitation-practice-2026-11-18.pdf\n\n今晚時間表（19:00–20:00食飯，20:30–22:00溫習，22:00瞓）：\n- 20:30–20:55 中文 W16篇篇流螢（已逾期，今晚主力）\n- 20:55–21:15 數學 UC04 訂正＋家長簽名（已逾期）\n- 21:15–21:40 歷史 Reflection Summative\n- 21:40–22:00 開始做數學 Paper 1 訂正\n\n聽日（12月11日，星期五）：\n- 完成歷史 Reflection＋數學 Paper 1 & 2 訂正\n- 作品展覽意向表\n- 游泳課，帶泳具\n- 繼續做中文閱讀卷＋W17篇篇流螢",
+   "links": [
+    {
+     "title": "英文 T1 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/english-t1-summative-practice-2026-11-16.pdf"
+    },
+    {
+     "title": "ICT Term 1 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/ict-t1-assessment-practice-2026-11-17.pdf"
+    },
+    {
+     "title": "地理 Our Restless Earth 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/geo-restless-earth-practice-2026-10-05.pdf"
+    },
+    {
+     "title": "中文背誦練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/chinese-recitation-practice-2026-11-18.pdf"
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "date_display": "12月9日（星期三）",
