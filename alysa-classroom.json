@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T16:18:28+08:00",
+ "updated_at": "2026-12-11T16:47:46+08:00",
  "source_checked_at": "2026-12-11T16:05:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
@@ -816,6 +816,33 @@
   "subjects": []
  },
  "study_plans": [
+  {
+   "date": "2026-12-11",
+   "date_display": "12月11日（星期五）",
+   "plan_text": "琛琛每日溫習計劃（12月11日，星期五）\n\n今日到期（23:59）：\n- 數學 Term1 Assessment Paper 1 Correction and Signature\n- 數學 Term1 Assessment Paper 2 Correction and Signature\n- 作品展覽科目意向表：今日內填好（表格：http://forms.gle/7BoekqSwAxxEcg2A8；展覽 2027-01-06，結果 12月17日公布）\n- 中文《閱讀護照》：今日最後限期，唔交會按「未做」處理\n\n逾期未交：\n- 中文 W16篇篇流螢：12月6日已到期\n- 數學 UC04（pop quiz）Correction and Parent Signature：11月30日已到期\n\n12月13日（星期日）23:59 到期：\n- 中文 W17篇篇流螢\n- 中文 Y6第一學期期末評估閱讀卷：1小時限時做卷，對答案記分，紅筆訂正＋家長簽名，13/12前上傳已訂正及簽署試卷照片（右上角寫姓名及分數）\n- 中文 Y6第一學期期末評估寫作卷（今日新增，100分）\n\n12月14日（星期一）到期：\n- 地理 Homework #4（homework booklet p.10–11）\n\n12月17日（星期四）到期：\n- Drama Improvisation Homework — 琛琛 Group 4：Anika、Alysa、Hayley、Tania\n- 下次體育課 12月17日：游泳補課名單已出，有 * 號嘅同學必須出席游泳課，無 * 號可選擇出席或留校；唔喺名單上嘅帶返普通體育服\n\n2027年1月6日到期：\n- ICT Thunkable 2：遊戲至少加 4 項新功能；Thunkable 帳戶只可存 3 個項目\n\n未定到期日：\n- 英文 Project、Dear Book log and Presentation、日文 Can-do\n\n已交：\n- 歷史 Reflection Summative 已交\n\n注意：\n- 英文 \"Can-do\" Task 5 唔見咗喺 Assigned／Missing／英文科 Classwork，未核實係咪已交，唔好當已交\n\n測驗／評估預告：\n- 數學 UC05：Classroom 搵唔到測驗日期，未能確認 — 要問返老師；今晚先溫 Unit 01–04\n- AMC 8：報名截止 2027-01-05（星期二），考試 2027-01-25（星期一）16:15–17:00 Room 501（暫定），費用 HK$100 現金；親身交資料＋HK$100 俾 Mr Forrest Li（514室）或 Mr Yan Cheung（506室）\n- 中文說話評估、地理 Our Restless Earth 評估、音樂筆試：日期未公布\n\n練習紙（之前出過，永久連結）：\n- 英文 T1 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/english-t1-summative-practice-2026-11-16.pdf\n- ICT Term 1 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/ict-t1-assessment-practice-2026-11-17.pdf\n- 地理 Our Restless Earth 練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/geo-restless-earth-practice-2026-10-05.pdf\n- 中文背誦練習紙：\nhttps://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/chinese-recitation-practice-2026-11-18.pdf\n\n今晚時間表（19:00–20:00食飯，20:30–22:00溫習，22:00瞓）：\n- 20:30–20:55 數學 Paper 1 & 2 訂正（今晚到期）\n- 20:55–21:15 作品展覽意向表＋中文《閱讀護照》（今日到期）\n- 21:15–21:40 中文 W16篇篇流螢（已逾期）\n- 21:40–22:00 數學 UC04 訂正＋家長簽名（已逾期）\n\n聽日（12月12日，星期六）：\n- 中文 W17篇篇流螢、閱讀卷（1小時限時）、寫作卷\n- 地理 Homework #4（星期一到期）",
+   "links": [
+    {
+     "title": "作品展覽科目意向表（今日截止）",
+     "url": "http://forms.gle/7BoekqSwAxxEcg2A8"
+    },
+    {
+     "title": "英文 T1 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/english-t1-summative-practice-2026-11-16.pdf"
+    },
+    {
+     "title": "ICT Term 1 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/ict-t1-assessment-practice-2026-11-17.pdf"
+    },
+    {
+     "title": "地理 Our Restless Earth 練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/geo-restless-earth-practice-2026-10-05.pdf"
+    },
+    {
+     "title": "中文背誦練習紙",
+     "url": "https://raw.githubusercontent.com/jcho919/alysa-classroom-data/main/pdfs/chinese-recitation-practice-2026-11-18.pdf"
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "date_display": "12月10日（星期四）",
