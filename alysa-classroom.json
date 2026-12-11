@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-10T17:04:58+08:00",
- "source_checked_at": "2026-12-10T16:20:00+08:00",
+ "updated_at": "2026-12-11T16:18:28+08:00",
+ "source_checked_at": "2026-12-11T16:05:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
   {
    "course": "6C FTP and English Secondary",
-   "title": "Dear Book, log your progress…",
+   "title": "Dear Book log and Presentation",
    "due_iso": null,
    "due_display": "No due date",
    "status": "assigned",
@@ -13,8 +13,8 @@
    "status_en": "Assigned"
   },
   {
-   "course": "6C FTP and English Secondary",
-   "title": "\"Can-do\" Task 5",
+   "course": "Y6-B Japanese 日本語 にほんご 2026-27 (Nov-Mar)",
+   "title": "Can-do",
    "due_iso": null,
    "due_display": "No due date",
    "status": "assigned",
@@ -26,15 +26,6 @@
    "title": "Project",
    "due_iso": null,
    "due_display": "No due date",
-   "status": "assigned",
-   "status_zh": "未交",
-   "status_en": "Assigned"
-  },
-  {
-   "course": "6C History 2026-2027",
-   "title": "Reflection Summative",
-   "due_iso": "2026-12-11",
-   "due_display": "Due 11 Dec, 23:59",
    "status": "assigned",
    "status_zh": "未交",
    "status_en": "Assigned"
@@ -69,6 +60,15 @@
   {
    "course": "6C中文 2026-2027",
    "title": "Y6第一學期期末評估閱讀卷",
+   "due_iso": "2026-12-13",
+   "due_display": "Due 13 Dec, 23:59",
+   "status": "assigned",
+   "status_zh": "未交",
+   "status_en": "Assigned"
+  },
+  {
+   "course": "6C中文 2026-2027",
+   "title": "Y6第一學期期末評估寫作卷",
    "due_iso": "2026-12-13",
    "due_display": "Due 13 Dec, 23:59",
    "status": "assigned",
@@ -114,28 +114,34 @@
  ],
  "announcements": [
   {
-   "course": "6CD Girls PE",
+   "course": "6CD Girls PE 2026-2027",
    "title": "",
+   "posted": "2026-12-11",
+   "body": "Dear 6CD Girls, Please find the attached swimming make-up list for the coming Tuesday's PE lesson. Please note: The next PE lesson is on Dec 17, 2026. All students whose names are marked with * in the table must attend the swimming lesson. Students whose names do not have * may choose whether or not to attend the swimming lesson. Those not attending will stay in the school. If your name is not on the list, please bring your regular PE kit to school. Any questions please come to Ms Yau or Ms Grace. Thank you! 附件：PDF「Swimming Make Up List (2026-2027) 6CD Girls (1).pdf」。"
+  },
+  {
+   "course": "6CD Girls PE 2026-2027",
+   "title": "Tomorrow (11/12) will be the 4th Swimming lesson",
    "posted": "2026-12-10",
    "body": "Dear all, Tomorrow (11/12) will be the 4th Swimming lesson, please bring your Swimming Kit. Regards, Ms Yau"
   },
   {
-   "course": "6C/6D STEM",
-   "title": "Welcome Rotation 2 Year 6 students to STEM 6C/6D !",
-   "posted": "2026-12-09",
-   "body": "Say hi in the comments below! Mr. Man. 班級留言共 37 則，全部 9/12，全部簡短打招呼（例如 Hi Mr Man!、Hi!、Hello everyone! I'm excited to be here!）；Alysa Cho 未留言。"
-  },
-  {
    "course": "2627_6C Mathematics Secondary",
-   "title": "",
+   "title": "AMC 8",
    "posted": "2026-12-09",
-   "body": "Established in 1950, the American Mathematics Competitions (AMC) is the leading mathematics competition in the US. It challenges students to think critically, use logic and problem-solving skills and tackle complex mathematical problems in a short period of time. This is a voluntary competition for any Y5 and Y6 student who would like to try to challenge themselves and practice their problem solving skills. We are delighted to be able to offer you the opportunity to participate in this competition. There are two levels of competition: AMC 8 for students in Year 8 and below; AMC 10/12 for students in Year 10 and below. As our students are aged under 14.5, they are eligible to participate in the AMC 8 competition, and if they achieve high scores, they might receive a prize. The AMC 8 competition will take place on Friday 23 January 2026 at 2:00-2:40pm. It is a 40-minute exam consisting of 25 multiple-choice questions. Interested students will need to pay HKD100 to join the competition. Please note that your participation is at your own expense. Please fill in the below information and return it to Mr Forrest Li or Mr Yan Cheung, together with HKD100, before the end of Friday 12 December 2025 [sic]. Please note that after the deadline, no registration can be arranged. Please ask your teacher if you have any questions. The AMC 8 competition is an individual event and requires your full concentration and attention. Please note that we will be selecting a small group of students for AMC 10/12. The recommended students should have achieved high scores in the AMC 8 competition and have a strong interest in mathematics. 注意：帖文話「fill in the below information」但 Stream 未見表格／附件／報名資料；正文日期（2026-01-23、2025-12-12）同 9/12 記錄（2027-01-05 截止、2027-01-25 考試）唔同，未確認。"
+   "body": "Established in 1950, the American Mathematics Competitions (AMC) is the world's oldest mathematics competition. Every year, over 300,000 students in more than 6,000 schools across 50 states participate. It is the main pathway to the International Mathematical Olympiad (IMO). The AMC 8 is an online competition with 25 multiple-choice questions, open to students in Grade 8 or below, under 15.5 years of age on the day of the competition. Registration Deadline: Tuesday, Jan 5, 2027 Date / Time: Monday, Jan 25, 2027 16:15-17:00 (Room 501) (Tentative) Format: Online, 40 minutes, 25 multiple-choice questions. Fee: HKD 100 (cash) To register, please fill in the below information and return it to Mr. Forrest Li (room 514) or Mr. Yan Cheung (room 506) with HKD 100. Please note that this registration is only for the AMC 8. We would like to recommend students who want to take the AMC 10/12 to sign up separately. Registration for the AMC 10/12 has already begun, with more information to follow. 注意：帖文話「fill in the below information」但 Stream 未見表格／附件／報名資料；報名須親身交資料＋HK$100 現金。"
   },
   {
    "course": "6C FTP and English Secondary",
    "title": "Secret Santa 6C",
    "posted": "2026-12-09",
-   "body": "正文只有連結 https://docs.google.com/spreadsheets/d/1c3a5N3KcNqO7O8bXv3e3wE_8z7yKzX8Qv4e2eQp9s7z/edit?usp=sharing。附件：Google Sheets「Secret Santa 6C」。"
+   "body": "正文只有連結 https://docs.google.com/spreadsheets/d/1UQ3WUqU4H6vK5iS8f7f5XkN1Y0QyXKQV3B4sJdKj0/edit?usp=sharing（今日版本連結同 9/12 記錄唔同，未確認）。附件：Google Sheets「Secret Santa 6C」。"
+  },
+  {
+   "course": "6C/6D STEM",
+   "title": "Welcome Rotation 2 Year 6 students to STEM 6C/6D!",
+   "posted": "2026-12-09",
+   "body": "Say hi in the comments below! Mr. Man. 班級留言共 37 則，全部 9/12，全部簡短打招呼（例如 Hi Mr Man!、Hi!、Hello everyone! I'm excited to be here!）；Alysa Cho 未留言。"
   },
   {
    "course": "2627 6C Geography",
@@ -144,10 +150,16 @@
    "body": "Dear all, Reminder: Homework #4(Homework booklet) p10.p.11 is due Monday 14th December. Please complete the questions in the booklet. Many thanks, Ms. Cormack"
   },
   {
+   "course": "Y6CD Food and Nutrition #2",
+   "title": "Welcome to Year 6 Food & Nutrition",
+   "posted": "2026-12-08",
+   "body": "Please bring a bottle to class tomorrow as we will make a smoothie in our first lesson."
+  },
+  {
    "course": "6C FTP and English Secondary",
    "title": "Robotics Christmas workshop",
    "posted": "2026-12-07",
-   "body": "Dear 6C, We are hosting a Robotics Christmas workshop on 18th December. Please indicate your interest by filling in this form by 10/12 (link: https://forms.gle/6Z9U7F2mJw2JdYp7) We look forward to seeing you there!（表格 10/12 截止；工作坊 18/12。注意：今日版本日期／連結同之前記錄（15/12 16:15–17:45，611室；forms.office.com/r/WcXQ8K6R6p）唔同，未確認。）"
+   "body": "Dear Students, Let's celebrate Christmas by exploring robotics with your friends! Make a snowman or Santa or Christmas tree using Lego or Arduino. Workshop details: Date: 15/12 (Tuesday) Time: 4:15 - 5:45 pm Venue: 611 Participants: Year 5 and 6 students Quota: 18 (first come, first served) Please fill in the google form below and sign up for the workshop by 10/12 (Wednesday). https://docs.google.com/forms/d/e/1FAIpQLSet1MS3ZcK7ESbViBwwVAVuUAGfwXRQXRx2SWTv9RG5BUfCNA/viewform Thank you! Ms Rebecca（工作坊 15/12；報名 10/12 已截止。今日版本已確認，12月18日／forms.gle 版本已唔見。）"
   },
   {
    "course": "Y6-B Japanese 日本語 にほんご 2026-27 (Nov-Mar)",
@@ -159,7 +171,7 @@
    "course": "6C FTP and English Secondary",
    "title": "Work Exhibition",
    "posted": "2026-12-04",
-   "body": "Dear Parents and Students, We are delighted to invite you to participate in this year's Work Exhibition. This event celebrates our students' hard work and achievements, and it is also a wonderful chance for our families to see the results of the learning in the classroom. Please take a moment to fill in the Google Form below indicating which subjects you would like your child's work to be displayed in. Kindly complete the form by 11th December 2026. The exhibition will be held on 6th January 2027, with results announced by 17th December 2026. We are delighted to have the opportunity to celebrate your children's learning achievements. Thank you for your support. The link to the form is: https://forms.office.com/r/8r5j4b3FqK Warm regards, Mr. Ghomrassi and Ms. Chung（科目意向表 11/12 截止；展覽 2027-01-06；結果 17/12 公布。）"
+   "body": "Dear Parents and Students, We are delighted to invite you to participate in this year's Work Exhibition. This event celebrates our students' hard work and achievements, and it is also a wonderful chance for our families to see the results of the learning in the classroom. Please take a moment to fill in the Google Form below indicating which subjects you would like your child's work to be displayed in. Kindly complete the form by 11th December 2026. The exhibition will be held on 6th January 2027, with results announced by 17th December 2026. We are delighted to have the opportunity to celebrate your children's learning achievements. Thank you for your support. The link to the form is: https://forms.office.com/r/8r5j4b3FqK Warm regards, Mr. Ghomrassi and Ms. Chung（科目意向表 11/12 截止；展覽 2027-01-06；結果 17/12 公布。注意：今日 Stream 顯示嘅連結係 http://forms.gle/7BoekqSwAxxEcg2A8「Work Exhibition - Student's Subject Preference」，同正文連結唔同。）"
   },
   {
    "course": "6C中文 2026-2027",
@@ -169,27 +181,9 @@
   },
   {
    "course": "6C/6D STEM",
-   "title": "STEM Arcade Game",
+   "title": "Arcade Game Project",
    "posted": "2026-12-03",
-   "body": "Dear all, We are excited to announce the launch of the STEM Arcade Game project! All Year 6 students will create their own arcade games using Scratch. Below is the STEM project timeline: (1) Week 1 (Dec 8-12): Project preparation and learning (2) Week 2 (Dec 15-19): Design and development (3) Week 3 (Jan 5-9): Final testing and showcase preparation (4) Week 4 (Jan 12-16): Arcade game showcase and peer assessment All details and materials will be available on the STEM Google Classroom. The project will be graded as a summative assessment, so please take it seriously and prepare well. Let's make this a great project together! For those who have not submitted the first STEM assignment yet, please catch up on Tuesday (Dec 8) during P0/FTP. Mr. Chung（2026-12-04 已編輯；補測日期 12月8日星期二 P0／FTP 已過。）"
-  },
-  {
-   "course": "6C Drama",
-   "title": "Write your groups:",
-   "posted": "2026-12-03",
-   "body": "Dear all, Please write your groups and members in the comments.（班級留言共 6 則：7/12 Tania So：Group 4: Anika, Alysa, Hayley, Tania；7/12 Renee Tam：Group 2: Renee, Ainsley, Ellie, Tanya；7/12 Isla To：Group 6: Waverley, Chloe, Isla, Aria；6/12 Charmaine Ng：Group 5: Nahla, Ainsley, Charlotte?（顯示截斷）；3/12 Sophie Yung：Group 3: Isla H, Sophie, Anise, Nicole；3/12 Renee Tam：Group 1: Anise, Nicole, Isla H, Tanya）"
-  },
-  {
-   "course": "6C中文 2026-2027",
-   "title": "",
-   "posted": "2026-12-03",
-   "body": "各位同學： 1. 完成4篇課外閱讀和1篇閱讀報告，可以達到M級； 2. 完成5篇課外閱讀和1篇閱讀報告，可以達到S級； 3. 完成6篇課外閱讀和2篇閱讀報告，可以達到Ex級。 請大家努力閱讀，積極參加！ 有疑問可以諮詢中文老師。 謝謝！ 附件：PDF「2026-2027閱讀護照(Y6) _完稿.pdf」。等級標準今日版本同 8/12 記錄一致，已確認。"
-  },
-  {
-   "course": "6CD Girls PE",
-   "title": "Swimming Lessons in Term 1",
-   "posted": "2026-12-03",
-   "body": "Dear all, Due to the Chinese Field Trip on 3/12/2026, the 4th swimming lesson has been rescheduled to 11/12/2026. Please remember to bring your swimming kit. Regards, Ms Yau（原帖 11月16日建立，3/12 編輯）"
+   "body": "Kind reminder, Arcade Game Project: Tuesday 8th December during P0/FTP period - projects will be graded. Please ensure your arcade game is ready for assessment and uploaded to the Steam page, with all necessary materials prepared. Thank you! Mr. Man.（2026-12-03 建立，12月4日編輯；評分日 12月8日已過。）"
   }
  ],
  "materials": [
@@ -197,17 +191,11 @@
    "course": "2627 6C Geography",
    "title": "Y6 Lesson 9 & 10: Erosion and Deposition",
    "posted": "2026-12-08",
-   "body": "Y6 Lesson 9 & 10: Erosion and Deposition（教材，非功課／公告）。"
+   "body": "Y6 Lesson 9 & 10: Erosion and Deposition（教材，非功課／公告）。附件：Google Slides「Lesson 9 & 10_2026-2027」；Google Docs「Erosion and deposition note」。"
   }
  ],
  "grades": [],
  "calendar": [
-  {
-   "date_iso": "2026-12-11",
-   "date_display": "12月11日 星期五",
-   "time": "",
-   "title": "📝 功課到期：6C History Reflection Summative"
-  },
   {
    "date_iso": "2026-12-11",
    "date_display": "12月11日 星期五",
@@ -233,10 +221,22 @@
    "title": "📝 功課到期：6C中文 Y6第一學期期末評估閱讀卷"
   },
   {
+   "date_iso": "2026-12-13",
+   "date_display": "12月13日 星期日",
+   "time": "",
+   "title": "📝 功課到期：6C中文 Y6第一學期期末評估寫作卷"
+  },
+  {
    "date_iso": "2026-12-17",
    "date_display": "12月17日 星期四",
    "time": "",
    "title": "📝 功課到期：6C Drama Improvisation Homework"
+  },
+  {
+   "date_display": "12月24日 星期四",
+   "date_iso": "2026-12-24",
+   "time": "",
+   "title": "Christmas Eve"
   },
   {
    "date_iso": "2027-01-06",
