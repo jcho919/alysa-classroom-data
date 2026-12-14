@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T16:47:46+08:00",
- "source_checked_at": "2026-12-11T16:05:00+08:00",
+ "updated_at": "2026-12-14T16:16:49+08:00",
+ "source_checked_at": "2026-12-14T16:08:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
   {
@@ -31,19 +31,28 @@
    "status_en": "Assigned"
   },
   {
-   "course": "2627_6C Mathematics Secondary",
-   "title": "26-27 Term1 Assessment Paper 1 Correction and Signature",
-   "due_iso": "2026-12-11",
-   "due_display": "Due 11 Dec, 23:59",
+   "course": "6C Drama",
+   "title": "Improvisation Homework",
+   "due_iso": "2026-12-17",
+   "due_display": "Thursday 23:59",
+   "status": "assigned",
+   "status_zh": "未交",
+   "status_en": "Assigned"
+  },
+  {
+   "course": "6C中文 2026-2027",
+   "title": "W18篇篇流螢",
+   "due_iso": "2026-12-20",
+   "due_display": "Sunday 20 Dec",
    "status": "assigned",
    "status_zh": "未交",
    "status_en": "Assigned"
   },
   {
    "course": "2627_6C Mathematics Secondary",
-   "title": "26-27 Term1 Assessment Paper 2 Correction and Signature",
-   "due_iso": "2026-12-11",
-   "due_display": "Due 11 Dec, 23:59",
+   "title": "7.1.8 Exercise 7.1 Q18-20",
+   "due_iso": "2027-04-30",
+   "due_display": "30 Apr 2027",
    "status": "assigned",
    "status_zh": "未交",
    "status_en": "Assigned"
@@ -52,61 +61,43 @@
    "course": "6C中文 2026-2027",
    "title": "W17篇篇流螢",
    "due_iso": "2026-12-13",
-   "due_display": "Due 13 Dec, 23:59",
-   "status": "assigned",
-   "status_zh": "未交",
-   "status_en": "Assigned"
-  },
-  {
-   "course": "6C中文 2026-2027",
-   "title": "Y6第一學期期末評估閱讀卷",
-   "due_iso": "2026-12-13",
-   "due_display": "Due 13 Dec, 23:59",
-   "status": "assigned",
-   "status_zh": "未交",
-   "status_en": "Assigned"
-  },
-  {
-   "course": "6C中文 2026-2027",
-   "title": "Y6第一學期期末評估寫作卷",
-   "due_iso": "2026-12-13",
-   "due_display": "Due 13 Dec, 23:59",
-   "status": "assigned",
-   "status_zh": "未交",
-   "status_en": "Assigned"
-  },
-  {
-   "course": "6C Drama",
-   "title": "Improvisation Homework",
-   "due_iso": "2026-12-17",
-   "due_display": "Due 17 Dec",
-   "status": "assigned",
-   "status_zh": "未交",
-   "status_en": "Assigned"
-  },
-  {
-   "course": "6C ICT (2026-2027)",
-   "title": "Thunkable 2",
-   "due_iso": "2027-01-06",
-   "due_display": "Due 6 Jan 2027",
-   "status": "assigned",
-   "status_zh": "未交",
-   "status_en": "Assigned"
-  },
-  {
-   "course": "6C中文 2026-2027",
-   "title": "W16篇篇流螢",
-   "due_iso": "2026-12-06",
-   "due_display": "Due 6 Dec, 23:59",
+   "due_display": "Yesterday 23:59",
    "status": "missing",
    "status_zh": "已逾期",
    "status_en": "Missing"
   },
   {
-   "course": "2627_6C Mathematics Secondary",
+   "course": "2627_6C Mathematics",
+   "title": "6.1.9 Exercise 6.1 Q19-24",
+   "due_iso": "2026-12-07",
+   "due_display": "Monday 7 Dec 23:59",
+   "status": "missing",
+   "status_zh": "已逾期",
+   "status_en": "Missing"
+  },
+  {
+   "course": "2627_6C Mathematics",
+   "title": "UC04（pop quiz）",
+   "due_iso": "2026-12-07",
+   "due_display": "Monday 7 Dec",
+   "status": "missing",
+   "status_zh": "已逾期",
+   "status_en": "Missing"
+  },
+  {
+   "course": "2627_6C Mathematics",
+   "title": "6.1.12 Exercise 6.1 Q25-28",
+   "due_iso": "2026-12-09",
+   "due_display": "Wednesday 9 Dec 23:59",
+   "status": "missing",
+   "status_zh": "已逾期",
+   "status_en": "Missing"
+  },
+  {
+   "course": "2627_6C Mathematics",
    "title": "UC04（pop quiz）Correction and Parent Signature",
    "due_iso": "2026-11-30",
-   "due_display": "Due 30 Nov, 23:59",
+   "due_display": "Monday 30 Nov",
    "status": "missing",
    "status_zh": "已逾期",
    "status_en": "Missing"
@@ -197,52 +188,40 @@
  "grades": [],
  "calendar": [
   {
-   "date_iso": "2026-12-11",
-   "date_display": "12月11日 星期五",
-   "time": "",
-   "title": "📝 功課到期：2627_6C Mathematics Secondary 26-27 Term1 Assessment Paper 1 Correction an…"
-  },
-  {
-   "date_iso": "2026-12-11",
-   "date_display": "12月11日 星期五",
-   "time": "",
-   "title": "📝 功課到期：2627_6C Mathematics Secondary 26-27 Term1 Assessment Paper 2 Correction an…"
-  },
-  {
-   "date_iso": "2026-12-13",
-   "date_display": "12月13日 星期日",
-   "time": "",
-   "title": "📝 功課到期：6C中文 W17篇篇流螢"
-  },
-  {
-   "date_iso": "2026-12-13",
-   "date_display": "12月13日 星期日",
-   "time": "",
-   "title": "📝 功課到期：6C中文 Y6第一學期期末評估閱讀卷"
-  },
-  {
-   "date_iso": "2026-12-13",
-   "date_display": "12月13日 星期日",
-   "time": "",
-   "title": "📝 功課到期：6C中文 Y6第一學期期末評估寫作卷"
-  },
-  {
    "date_iso": "2026-12-17",
    "date_display": "12月17日 星期四",
    "time": "",
    "title": "📝 功課到期：6C Drama Improvisation Homework"
   },
   {
-   "date_display": "12月24日 星期四",
-   "date_iso": "2026-12-24",
+   "date_iso": "2026-12-20",
+   "date_display": "12月20日 星期日",
    "time": "",
-   "title": "Christmas Eve"
+   "title": "📝 功課到期：6C中文 W18篇篇流螢"
   },
   {
-   "date_iso": "2027-01-06",
-   "date_display": "1月6日 星期三",
+   "date_iso": "2026-12-24",
+   "date_display": "12月24日 星期四",
+   "title": "Christmas Eve",
+   "time": ""
+  },
+  {
+   "date_iso": "2026-12-25",
+   "date_display": "12月25日 星期五",
+   "title": "Christmas Day",
+   "time": ""
+  },
+  {
+   "date_iso": "2026-12-26",
+   "date_display": "12月26日 星期六",
+   "title": "First Weekday After Christmas Day",
+   "time": ""
+  },
+  {
+   "date_iso": "2027-04-30",
+   "date_display": "4月30日 星期五",
    "time": "",
-   "title": "📝 功課到期：6C ICT (2026-2027) Thunkable 2"
+   "title": "📝 功課到期：2627_6C Mathematics Secondary 7.1.8 Exercise 7.1 Q18-20"
   }
  ],
  "timetable": {
