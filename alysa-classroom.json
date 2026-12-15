@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T16:18:39+08:00",
+ "updated_at": "2026-12-15T16:32:27+08:00",
  "source_checked_at": "2026-12-14T16:08:00+08:00",
  "notice": "資料由Manhattan先生每日整理推送，只讀",
  "homework": [
@@ -795,6 +795,12 @@
   "subjects": []
  },
  "study_plans": [
+  {
+   "date": "2026-12-15",
+   "date_display": "12月15日（星期二）",
+   "plan_text": "琛琛每日溫習計劃（12月15日，星期二）\n\n⚠️ 今日未能登入 Classroom 核實：學校帳號已儲存密碼被 Google 拒絕（Wrong password）。以下按12月14日16:36實查，今日新功課／已交變化未核實。\n\n逾期未交（12月14日實查5項，昨晚已清可跳過）：\n- 中文 W17篇篇流螢（12月13日到期）\n- 數學 Term 1 Paper 2 Correction and Parent Signature（12月11日到期）\n- 數學 Term 1 Paper 1 Correction and Parent Signature（12月10日到期）\n- 中文 W16篇篇流螢（12月6日到期）\n- 數學 UC04（11月30日到期）\n\n本週／之後：\n- 12月17日（星期四）23:59 Drama Improvisation Homework；同日 PE 游泳補課，名單有 * 嘅同學帶泳具\n- 12月20日（星期日）23:59 中文 W18篇篇流螢\n- 聖誕假期中文功課：閱讀護照 x2＋W18；記得還圖書\n- 2027年1月6日 ICT Thunkable 2\n- 無到期日：英文 Project、Dear Book, I Want to Share With You...、日文 Can-do\n\n測驗預告：日文1月中同3月中各有一次課堂小評估，確實日期未公布；未來7日無已確認測驗。\n\n今晚時間表（19:00–20:00食飯，20:30–22:00溫習，22:00瞓）：\n- 20:30–21:00 Drama Improvisation Homework（星期四到期，先做）\n- 21:00–21:30 清一項逾期，如數學 UC04 或 Paper 1/2 訂正\n- 21:30–22:00 開始中文 W18篇篇流螢\n\n聽日（12月16日，星期三）：完成 Drama、繼續清逾期、繼續 W18。",
+   "links": []
+  },
   {
    "date": "2026-12-14",
    "date_display": "12月14日（星期一）",
